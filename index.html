@@ -9,9 +9,123 @@
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preload" href="/fonts/ArchivoBlack-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Philgood Media – Philip Spiekermann. Art Direction und Brand Design aus dem Ruhrgebiet. Marken, Packaging, Print und Messedesign für Gastronomie, Sport und Unternehmen." />
+
+    <!-- Primary SEO -->
+    <title>Philgood Media — Art Direction &amp; Brand Design | Ruhrgebiet</title>
+    <meta name="description" content="Philgood Media – Philip Spiekermann. Art Direction und Brand Design aus dem Ruhrgebiet. Logos, Corporate Identity, Packaging und Messedesign für Gastronomie, Sport und Unternehmen in NRW." />
+    <meta name="keywords" content="Grafikdesigner Ruhrgebiet, Brand Design NRW, Art Direction Recklinghausen, Logo Design Ruhrgebiet, Corporate Identity NRW, Packaging Design, Grafikdesigner freelance, Philgood Media" />
+    <meta name="author" content="Philip Spiekermann" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.philgoodmedia.de/" />
     <meta name="theme-color" content="#ffffff" />
-    <title>Philgood Media — Art Direction &amp; Brand Design</title>
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.philgoodmedia.de/" />
+    <meta property="og:title" content="Philgood Media — Art Direction &amp; Brand Design | Ruhrgebiet" />
+    <meta property="og:description" content="Philip Spiekermann — Art Director aus dem Ruhrgebiet. Logos, Marken, Packaging und Messedesign für Gastronomie, Sport und Unternehmen in NRW." />
+    <meta property="og:image" content="https://www.philgoodmedia.de/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="Philgood Media" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://www.philgoodmedia.de/" />
+    <meta name="twitter:title" content="Philgood Media — Art Direction &amp; Brand Design" />
+    <meta name="twitter:description" content="Philip Spiekermann — Art Director aus dem Ruhrgebiet. Logos, Marken, Packaging und Messedesign für Gastronomie, Sport und Unternehmen in NRW." />
+    <meta name="twitter:image" content="https://www.philgoodmedia.de/og-image.jpg" />
+
+    <!-- Schema.org JSON-LD: Person + LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://www.philgoodmedia.de/#philip",
+          "name": "Philip Spiekermann",
+          "jobTitle": "Art Director & Grafikdesigner",
+          "url": "https://www.philgoodmedia.de/",
+          "email": "philipspiekermann@hotmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Recklinghausen",
+            "addressRegion": "Nordrhein-Westfalen",
+            "addressCountry": "DE"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/philip-spiekermann-450403205/",
+            "https://www.behance.net/philsez"
+          ]
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.philgoodmedia.de/#business",
+          "name": "Philgood Media",
+          "url": "https://www.philgoodmedia.de/",
+          "logo": "https://www.philgoodmedia.de/brand/pg-horizontal.svg",
+          "image": "https://www.philgoodmedia.de/og-image.jpg",
+          "description": "Art Direction und Brand Design aus dem Ruhrgebiet. Logos, Corporate Identity, Packaging und Messedesign für Gastronomie, Sport und Unternehmen.",
+          "founder": { "@id": "https://www.philgoodmedia.de/#philip" },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Recklinghausen",
+            "addressRegion": "Nordrhein-Westfalen",
+            "addressCountry": "DE"
+          },
+          "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+              "@type": "GeoCoordinates",
+              "latitude": 51.6141,
+              "longitude": 7.1979
+            },
+            "geoRadius": "100000"
+          },
+          "serviceType": [
+            "Brand Design",
+            "Art Direction",
+            "Logo Design",
+            "Corporate Identity",
+            "Packaging Design",
+            "Messedesign",
+            "Social Media Design"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "philipspiekermann@hotmail.com",
+            "contactType": "customer service",
+            "availableLanguage": "German"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.philgoodmedia.de/#website",
+          "url": "https://www.philgoodmedia.de/",
+          "name": "Philgood Media",
+          "description": "Portfolio von Philip Spiekermann — Art Direction und Brand Design aus dem Ruhrgebiet.",
+          "publisher": { "@id": "https://www.philgoodmedia.de/#business" },
+          "inLanguage": "de-DE"
+        }
+      ]
+    }
+    </script>
+
+    <!-- Google Analytics 4 -->
+    <!-- SCHRITT 1: Ersetze G-XXXXXXXXXX mit deiner echten Measurement-ID aus analytics.google.com -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX', {
+        page_title: document.title,
+        page_location: window.location.href,
+        anonymize_ip: true
+      });
+    </script>
   </head>
   <body>
     <div id="root"></div>
