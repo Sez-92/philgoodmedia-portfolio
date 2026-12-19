@@ -2,8 +2,9 @@ import './vereinssport.css';
 import SportsMarquee from './SportsMarquee.jsx';
 import { ProjectLink } from './ProjectRequest.jsx';
 
-export const sportsTitle='Social Media Design für Sportvereine in Recklinghausen | Philgood Media';
-export const sportsDescription='Social-Media-Vorlagen im Poster-Look für Sportvereine im Kreis Recklinghausen. Spieltag, Ergebnis und Tor – in euren Vereinsfarben und selbst in Canva befüllbar.';
+import { sportsMeta } from './seo.js';
+export const sportsTitle=sportsMeta.title;
+export const sportsDescription=sportsMeta.description;
 
 const clubs=[
  {id:'herten07',name:'DJK Spvgg Herten 07',short:'Herten 07',accent:'#ed1c24',copy:'Rot. Schwarz. Volle Lautstärke.'},

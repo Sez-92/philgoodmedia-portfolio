@@ -10,7 +10,7 @@ export default function PosterGallery({items,onOpen}) {
   const [paused,setPaused]=useState(false);
   const [visible,setVisible]=useState(false);
   const [reduced,setReduced]=useState(false);
-  const [hidden,setHidden]=useState(document.hidden);
+  const [hidden,setHidden]=useState(false);
   const section=useRef(null);
   const artwork=useRef(null);
   const rail=useRef(null);
@@ -27,6 +27,7 @@ export default function PosterGallery({items,onOpen}) {
     observer.observe(section.current);
     const frame=location.hash==='#poster'?requestAnimationFrame(()=>section.current?.scrollIntoView({behavior:'instant'})):null;
     const visibility=()=>setHidden(document.hidden);
+    visibility();
     document.addEventListener('visibilitychange',visibility);
     return()=>{query.removeEventListener('change',update);observer.disconnect();if(frame!==null)cancelAnimationFrame(frame);document.removeEventListener('visibilitychange',visibility);};
   },[]);

@@ -9,5 +9,9 @@ const app = (
   </React.StrictMode>
 )
 
-if (root.hasChildNodes()) ReactDOM.hydrateRoot(root, app)
-else ReactDOM.createRoot(root).render(app)
+const projectHash = window.location.pathname === '/' && ['#fruehschicht', '#glutenfry'].includes(window.location.hash)
+if (root.hasChildNodes() && !projectHash) ReactDOM.hydrateRoot(root, app)
+else {
+  root.replaceChildren()
+  ReactDOM.createRoot(root).render(app)
+}

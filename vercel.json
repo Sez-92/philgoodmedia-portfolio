@@ -1,6 +1,13 @@
 {
   "trailingSlash": true,
   "rewrites": [
-    { "source": "/vereinssport/", "destination": "/vereinssport/index.html" }
+    {
+      "source": "/vereinssport/",
+      "destination": "/vereinssport/index.html"
+    },
+    {
+      "source": "/mediendesign-recklinghausen/",
+      "destination": "/mediendesign-recklinghausen/index.html"
+    }
   ]
 }
