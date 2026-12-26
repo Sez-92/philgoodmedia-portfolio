@@ -1,0 +1,72 @@
+#start{padding-top:calc(max(280px,100dvh) - var(--head))}
+#stage noscript{display:block;background:black;position:absolute;top:50%;width:100%;text-align:center;padding:1rem}
+.services,footer{max-width:1680px;margin:auto;padding:clamp(36px,6vw,114px) var(--edge)}
+.services{outline:none;font-size:clamp(1.15rem,1.8vw,1.85rem);line-height:1.35;letter-spacing:-.036em}
+.services h1,.services h2,.services h3{font-family:Archivo,sans-serif;font-weight:400;letter-spacing:-.075em;line-height:.98;margin:0 0 .4em;text-wrap:balance}
+.services h1{font-size:min(7.5vw,129px);max-width:22ch}
+.services h2{font-size:min(5.5vw,95px);max-width:20ch}
+.services h3{font-size:clamp(1.65rem,2.7vw,3rem);letter-spacing:-.055em;line-height:1.04}
+.services em{font-style:normal;color:var(--yellow)}
+.services p{max-width:51ch;margin:0 0 .8em}
+.services .label{font-size:1rem;font-weight:600;letter-spacing:-.025em;margin-bottom:1.6rem}
+.services .note,.services figcaption,.services .credits,.services .cta,.services .actions,.services .more{font-size:1rem;letter-spacing:-.015em}
+.services .note,.services .credits{margin-top:2rem;color:#c3c3c3;max-width:82ch}
+.services .lead,.services figcaption,.services .actions{display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.services .lead{margin:2rem 0 clamp(36px,4vw,85px)}
+.services .lead p,.services .lead .actions,.services .lead .cta,.services .actions .cta{margin:0}
+.services .actions{margin-top:2rem;justify-content:flex-start}
+.services .cta{flex:none}
+.services a:not(.cta,.projects a),footer a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
+.services a:not(.cta):hover,footer a:hover,.services summary:hover{color:var(--yellow)}
+.services figcaption{margin-top:.75rem}
+.services img{display:block;width:100%;height:auto}
+.services .duo,.services .clubshots,.services .cols,.services .portrait{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.45vw,22px)}
+.services .band{margin:clamp(60px,8vw,150px) 0 0;padding-top:clamp(36px,5vw,92px);border-top:1px solid #444}
+.services .clubshots,.services .cols{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(26px,3vw,54px)}
+.services .cols{font-size:clamp(1.03rem,1.36vw,1.38rem);letter-spacing:-.022em;list-style:none;padding:0;gap:2.6rem 2.5vw}
+.services .cols p{max-width:40ch}
+.services .cols.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.services .projects img{aspect-ratio:4/4.5;object-fit:cover;margin-bottom:20px}
+.services .projects a:last-child img{object-fit:contain;background:#101010}
+.services .club{margin-top:clamp(44px,6vw,100px)}
+.services .clubshots{margin-top:1.3rem}
+.services .clubshots button{cursor:zoom-in;display:block;width:100%}
+.services .clubshots button:hover{filter:brightness(1.1)}
+.services .packs article{display:flex;flex-direction:column;align-items:start;border-top:4px solid var(--yellow);padding-top:1.4rem}
+.services ul{padding-left:1.15em;line-height:1.55}
+.services .packs ul{margin:.5em 0 2em}
+.services .packs .cta{margin-top:auto}
+.services details{border-bottom:1px solid #393939;padding:1.25rem 0}
+.services details p{margin:1rem 0}
+.services summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:18px;cursor:pointer;font-weight:bold}
+.services summary::-webkit-details-marker{display:none}
+.services summary:after{content:"+";font:400 1.75rem/1 Arial}
+.services details[open] summary:after{content:"−";color:var(--yellow)}
+.services .portrait{align-items:center;gap:6vw}
+.services .portrait img{max-height:76svh;object-fit:cover}
+footer{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;flex-wrap:wrap;border-top:1px solid #444;font-size:1rem}
+footer img{width:140px}
+footer a{display:block;width:fit-content;padding:.44rem 0}
+footer p{color:#aaa}
+@media(max-width:760px){
+.services h1{font-size:10vw;line-height:1.02}
+.services h2{font-size:9vw}
+.services .lead,.services .actions{gap:1.3rem}
+.services .duo,.services .cols,.services .cols.two,.services .portrait{grid-template-columns:1fr}
+.services .duo img{aspect-ratio:1/1;object-fit:cover}
+.services .portrait{gap:36px}
+.services .clubshots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}
+.services .clubshots figure{flex:0 0 83%;scroll-snap-align:start}
+.services .clubshots figcaption{padding-bottom:.8rem}
+.services .projects img{aspect-ratio:1}
+.services figcaption{gap:.4rem}
+footer{flex-direction:column}
+}
+@media(max-height:500px) and (orientation:landscape){#start{padding-top:calc(max(280px,100dvh) - 53px)}}
+
+.legal{max-width:980px;font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.55;letter-spacing:-.014em;overflow-wrap:anywhere}
+.legal h1{font-size:min(10vw,83px);margin-bottom:1em}
+.legal h2{max-width:100%;font-size:clamp(1.55rem,4vw,2.4rem);line-height:1.12;letter-spacing:-.045em;margin-top:1.5em}
+.legal p{max-width:68ch}
+.formnote{color:#ccc;font-size:.95rem;letter-spacing:normal}
+.formnote a{text-decoration:underline}
